@@ -1,0 +1,19 @@
+Date,Account,Category,Description,Amount,Type,Original_Amount,Currency
+2022-03-02 10:11:00,Bank Account,Food,Brownie,50.0,Expense,50.0,INR
+2022-03-02 10:11:00,Bank Account,Other,Lent money,300.0,Expense,300.0,INR
+2022-03-01 19:50:00,Bank Account,Food,Dinner,78.0,Expense,78.0,INR
+2022-03-01 18:56:00,Bank Account,Transportation,Metro,30.0,Expense,30.0,INR
+2022-03-01 18:22:00,Bank Account,Food,Snacks,67.0,Expense,67.0,INR
+2022-03-01 18:22:00,Bank Account,Other,Gift received,100.0,Income,100.0,INR
+2022-03-01 18:21:00,Bank Account,Other,Family allowance,500.0,Income,500.0,INR
+2022-02-28 11:56:00,Bank Account,Food,Pizza,339.15,Expense,339.15,INR
+2022-02-28 11:45:00,Bank Account,Other,Refund received,200.0,Income,200.0,INR
+2022-02-27 15:29:00,Bank Account,Food,Lunch,243.0,Expense,243.0,INR
+2022-02-26 20:16:00,Bank Account,Food,Unknown,25.0,Expense,25.0,INR
+2022-02-26 17:37:00,Bank Account,Other,Family allowance,1500.0,Income,1500.0,INR
+2022-02-26 17:37:00,Bank Account,Other,Money transfer,100.0,Expense,100.0,INR
+2022-02-26 16:01:00,Bank Account,Social Life,Unknown,1700.0,Expense,1700.0,INR
+2022-02-26 14:07:00,Bank Account,Food,Snacks,40.0,Expense,40.0,INR
+2022-02-26 01:39:00,Bank Account,Food,Tea lights,84.0,Expense,84.0,INR
+2022-02-25 12:08:00,Bank Account,Food,Unknown,33.0,Expense,33.0,INR
+2022-02-24 22:32:00,Bank Account,Household,Unknown,303.0,Expense,303.0,INR
