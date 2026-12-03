@@ -74,13 +74,4 @@ python test_expenses.py
 
 **Average Expense:** ₹242.30
 
-## 7. Testing
-All 7 validation tests passed successfully.
 
-## 8. Limitations
-- The analysis uses a small practice dataset.
-- The results depend on the accuracy of the input data.
-- The analysis covers only the available transactions.
-
-## 9. Conclusion
-This project demonstrates data cleaning, exploratory data analysis, basic statistical calculations, data visualization, and testing using Python libraries.
